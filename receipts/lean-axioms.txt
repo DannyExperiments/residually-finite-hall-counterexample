@@ -1,0 +1,1 @@
+'HallWitness.fixedByOddPeriod' depends on axioms: [propext, Quot.sound]

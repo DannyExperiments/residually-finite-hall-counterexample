@@ -1,0 +1,17 @@
+---
+cff-version: 1.2.0
+message: Cite this version of the manuscript and proof archive.
+type: software
+title: A residually finite free-product obstruction to the L2-Hall property
+authors:
+- name: DannyExperiments
+repository-code: https://github.com/DannyExperiments/residually-finite-hall-counterexample
+preferred-citation:
+  type: article
+  title: A residually finite free-product obstruction to the L2-Hall property
+  authors:
+  - name: DannyExperiments
+  doi: 10.5281/zenodo.24722136
+  year: 2026
+version: 1.0.0
+doi: 10.5281/zenodo.24722136

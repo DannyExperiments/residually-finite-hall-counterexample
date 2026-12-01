@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\DeclareFontShape{OT1}{cmr}{bx}{n}{<5><6><7><8><9><10><10.95><12><14.4><17.28><20.74><24.88> cmbx10}{}
+\DeclareFontShape{OML}{cmm}{m}{it}{<5><6><7><8> cmmi8 <9> cmmi9 <10><10.95><12><14.4><17.28><20.74><24.88> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<5><6><7><8> cmsy8 <9> cmsy9 <10><10.95><12><14.4><17.28><20.74><24.88> cmsy10}{}
+\newtheorem{theorem}{Theorem}
+\raggedbottom
+\title{A residually finite free-product obstruction to the L2-Hall property}
+\date{1 December 2026}
+\begin{document}
+\begin{abstract}The free product of the finitely generated residually finite $L^2$-Hall groups BS(1,2) and Z fails the $L^2$-Hall property. A rank-three free subgroup factors through a rank-two free subgroup inside every finite-index overgroup. The same example disproves Fisher--Morales Conjecture 4.11 on graphs of free groups with cyclic edge groups.\end{abstract}
+\maketitle
+\section{The free-product question}
+Fisher and Morales \cite[p.~1592]{source} and Morales \cite[Question 3.4.3]{thesis} ask whether the free product of finitely generated, residually finite \(L^2\)-Hall groups must be \(L^2\)-Hall. Here \(G\) is \(L^2\)-Hall if every finitely generated \(U\le G\) lies in a finite-index \(J\le G\) such that the inclusion
+\[
+ H_1(U;\mathcal N(J))\longrightarrow H_1(J;\mathcal N(J))
+\]
+has kernel of von Neumann dimension zero. We use the dimension formulation, equivalent to injectivity after using the affiliated operator algebra.
+
+\begin{theorem}
+The finitely generated residually finite \(L^2\)-Hall groups \(\mathrm{BS}(1,2)\) and \(\mathbb Z\) have a free product which fails the \(L^2\)-Hall property.
+\end{theorem}
+
+Write \(A=\mathbb Z[1/2]\rtimes\mathbb Z\), with multiplication \((x,k)(y,l)=(x+2^ky,k+l)\). The elements \(b=(1,0)\) and \(t=(0,1)\) generate \(A\) and satisfy \(tbt^{-1}=b^2\), with the usual ascending-HNN description \(A=\mathrm{BS}(1,2)\). For an odd prime \(p\), reducing the dyadic coordinate modulo \(p\) and the integer coordinate modulo \(p-1\) gives a finite quotient, using the doubling action of \(\mathbb Z/(p-1)\) on \(\mathbb F_p\). If \(k\ne0\), choose \(p-1>|k|\); if \(k=0\) and \(x\ne0\), choose an odd prime avoiding the numerator of \(x\). These quotients separate all nonidentity elements. The group is solvable and hence amenable, as is \(B=\langle s\rangle\cong\mathbb Z\). Every subgroup of an amenable group is amenable and has vanishing first \(L^2\)-Betti number. Induction of the coefficient algebra preserves von Neumann dimension. Thus both factors are \(L^2\)-Hall, also by \cite[Example 3.10]{source}.
+
+\section{A dimension obstruction in every finite-index overgroup}
+Put \(G=A*B\) and \(V=\langle b,s\rangle\le G\), a free group of rank two by free-product normal form. Let
+\[
+ U=\langle b^2,s,bsb^{-1}\rangle .
+\]
+The two-sheeted cover of the two-loop rose for the map \(V\to\mathbb Z/2\) taking \(b\) to 1 and \(s\) to 0 has two \(b\)-edges joining its vertices in a cycle and one \(s\)-loop at each vertex. Choose one \(b\)-edge as spanning tree. The remaining three edges give the displayed free basis of \(U\), which is the kernel of this map.
+
+For any finite-index \(J\le G\) containing \(U\), use the action on the finite set of left cosets \(G/J\). The image of \(b\) is conjugate to its square, so the two permutations have the same order. Therefore the order of the image of \(b\) is odd, and the image of \(b\) is a power of the image of \(b^2\). As \(b^2\) fixes \(J\), so does \(b\). Hence \(b\in J\) and \(V\le J\). This argument includes nonnormal \(J\).
+
+For a free subgroup \(F_r\le J\) with \(r\ge1\), the dimension of \(H_1(F_r;\mathcal N(J))\) is \(r-1\). To see this directly, the rose chain map is the row with entries \(f_i-1\). Regular translation by the infinite-order \(f_i\) has no fixed vector in \(\ell^2(J)\), since a nonzero vector constant along an infinite orbit is not square-summable. Its difference from identity has dense range. Thus the row image has dimension one, with kernel of dimension \(r-1\), and there is no degree-two differential.
+
+The map from \(H_1(U;\mathcal N(J))\), of dimension two, factors through \(H_1(V;\mathcal N(J))\), of dimension one. Its kernel has dimension at least one. Since this holds for every candidate \(J\), \(G\) fails to be \(L^2\)-Hall.
+
+\section{The weighted-graph conjecture}
+The same example also disproves Conjecture 4.11 of \cite[p.~1597]{source}. View
+\[
+ G=\langle b,s,t\mid tbt^{-1}=b^2\rangle
+\]
+as a finite graph of free groups with one vertex group \(\langle b,s\rangle\) and one cyclic loop edge whose maps have images \(\langle b\rangle\) and \(\langle b^2\rangle\). In the graph of spaces both attaching maps have image the same \(b\)-circle, with degrees 1 and 2. The weighted graph of \cite[Definition 4.2]{source} is one loop with endpoint weights 1 and 2. Orient it with incoming weight 1. It is solvable, and its associated generalized Baumslag--Solitar group \(\mathrm{BS}(1,2)\) is amenable, hence \(L^2\)-Hall. Thus conditions (2) and (3) of that conjecture hold, while condition (1) fails by the theorem. This consequence uses the same witness.
+
+\paragraph{Prior work.}
+Proposition 3.14 of \cite{source} proves the positive closure result with subgroup separability. Its Remark 3.15 gives a negative example with factors admitting no nontrivial finite quotients. The odd-order finite-quotient observation for \(\mathrm{BS}(1,2)\) is an instance of Moldavanskii's argument \cite[Section 4]{mold}. The rank-decreasing factorization in every finite-index overgroup is what lets the dimension obstruction coexist with residual finiteness.
+
+\section*{Verification and disclosure}
+The mathematical argument and prior work were reviewed internally with AI assistance.
+The accompanying Lean source verifies the general action lemma that fixing the square and an odd power forces the generator to fix the specified point.
+The finite replay is diagnostic. This manuscript has not undergone peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
